@@ -7,7 +7,7 @@
   --line: #D8D4CB;
   --accent: #2F45FF;
 
-  --serif: "Instrument Serif", "Newsreader", Georgia, serif;
+  --serif: "Instrument Serif", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --pad: clamp(20px, 6.7vw, 96px);
@@ -47,8 +47,6 @@ section { scroll-margin-top: 80px; }
   color: var(--muted); margin: 0 0 12px;
 }
 .serif { font-family: var(--serif); font-weight: 400; }
-/* Instrument Serif's "1" reads like "l" — digits use Newsreader */
-.num { font-family: "Newsreader", Georgia, serif; }
 
 /* ---------- Nav ---------- */
 .nav {
